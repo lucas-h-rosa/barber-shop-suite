@@ -1,4 +1,4 @@
-# 💈 BarberDesk
+# 💈 barber-shop-desktop — *o BarberDesk*
 
 <p align="center">
   <a href="https://github.com/lucas-h-rosa/barber-shop-desktop">
