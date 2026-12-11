@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lucas-h-rosa/portfolio-web/main/docs/portfolio.schema.json",
+  "name": "Barber Shop Suite",
+  "group": "Desktop",
+  "tagline": "Gestão de barbearia com agenda, catálogo, histórico e relatórios em interfaces desktop e web.",
+  "problem": "Compartilhar regras de negócio entre interfaces diferentes e organizar a operação da barbearia.",
+  "solution": "Monorepo com núcleo Java, desktop Swing, API Spring Boot e frontend web conectados ao MySQL.",
+  "detail": "Validação de conflitos de horário, preservação de histórico e relatórios por período.",
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "Swing",
+    "MySQL"
+  ],
+  "order": 4,
+  "image": "docs/screenshots/home-web.png",
+  "imageAlt": "Tela da agenda do projeto Barber Shop Suite, com dados de demonstração."
+}
