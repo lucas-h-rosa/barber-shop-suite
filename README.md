@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/MySQL-8-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
   </a>
   <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge">
+    <img src="https://img.shields.io/badge/Licença-MIT-2ea44f?style=for-the-badge">
   </a>
 </p>
 
@@ -71,7 +71,7 @@ O **Barbershop** é um sistema para controle operacional completo de uma barbear
 
 ---
 
-## 🧠 Funcionalidades
+## ✨ Funcionalidades
 
 - Fluxo de bootstrap:
   - se não houver barbearia no banco, abre `TelaCadastroInicial` (desktop) ou setup via API;
@@ -110,29 +110,29 @@ O **Barbershop** é um sistema para controle operacional completo de uma barbear
 
 ## 🧭 Sumário
 
-- [Arquitetura dos Módulos](#-arquitetura-dos-módulos)
+- [Arquitetura](#️-arquitetura)
 - [Instruções de Execução por Módulo](#-instruções-de-execução-por-módulo)
 - [Reutilização do Núcleo e Paridade (RF11)](#-reutilização-do-núcleo-e-paridade-rf11)
 - [Dados de Demonstração Compartilhados](#-dados-de-demonstração-compartilhados)
-- [Imagens Compartilhadas](#-imagens-compartilhadas)
+- [Imagens Compartilhadas](#️-imagens-compartilhadas)
 - [Tecnologias](#-tecnologias)
-- [Regras de Construção do Projeto](#-regras-de-construção-do-projeto)
-- [Requisitos](#-requisitos)
-- [Instalação e Banco de Dados](#-instalação-e-banco-de-dados)
+- [Regras de construção do projeto](#-regras-de-construção-do-projeto)
+- [Requisitos](#️-requisitos)
+- [Instalação](#-instalação)
 - [Variáveis de Ambiente](#-variáveis-de-ambiente)
 - [Deploy Desktop (Windows / Linux)](#-deploy-desktop-windows--linux)
-- [Telas Principais](#-telas-principais)
-- [Regras de Negócio](#-regras-de-negócio-implementadas)
-- [Adesão aos Requisitos](#-adesão-aos-requisitos-estado-atual)
+- [Telas Principais](#️-telas-principais)
+- [Regras de Negócio (Implementadas)](#-regras-de-negócio-implementadas)
+- [Adesão aos Requisitos (Estado Atual)](#-adesão-aos-requisitos-estado-atual)
 - [Testes Automatizados](#-testes-automatizados)
 - [Verificação do Sistema (Smoke Test)](#-verificação-do-sistema-smoke-test)
 - [Screenshots](#-screenshots)
-- [Autor](#-autor)
+- [Autor](#‍-autor)
 - [Licença](#-licença)
 
 ---
 
-## 🏗️ Arquitetura dos Módulos
+## 🏗️ Arquitetura
 
 O repositório é um **monorepo multi-módulo Maven**, organizado em quatro módulos com papéis bem delimitados:
 
@@ -329,7 +329,7 @@ Essa decisão mantém a identidade visual sincronizada entre web, API e desktop,
 
 ---
 
-## 🛠️ Tecnologias
+## 🧰 Tecnologias
 
 - **Linguagem & Plataforma:** Java 17 · Spring Boot 3.2.5 · HTML5 / CSS3 / JavaScript Vanilla
 - **Build & Módulos:** Apache Maven, monorepo multi-módulo com versões centralizadas no `pom.xml` raiz
@@ -342,7 +342,7 @@ Essa decisão mantém a identidade visual sincronizada entre web, API e desktop,
 
 ---
 
-## 📐 Regras de Construção do Projeto
+## 📐 Regras de construção do projeto
 
 - Identificadores (classes, métodos, variáveis, rotas, contratos JSON, tabelas e colunas do banco) usam inglês quando representam lógica técnica nova; nomes de domínio herdados em português são mantidos quando já fazem parte do contrato do projeto.
 - Comentários no código ficam reservados para decisões não óbvias: o "porquê", não o "o quê".
@@ -361,7 +361,7 @@ Essa decisão mantém a identidade visual sincronizada entre web, API e desktop,
 
 ---
 
-## 🔧 Instalação e Banco de Dados
+## 🔧 Instalação
 
 ```bash
 git clone https://github.com/lucas-h-rosa/barber-shop-suite.git
@@ -568,3 +568,5 @@ java -cp desktop/target/barber-shop-desktop-1.0-SNAPSHOT.jar br.com.barbershop.a
 Distribuído sob a licença MIT. Consulte o arquivo [LICENSE](./LICENSE) para mais detalhes.
 
 A licença MIT cobre o código e os assets originais deste repositório. Bibliotecas e ferramentas de terceiros permanecem sujeitas às respectivas licenças.
+
+---

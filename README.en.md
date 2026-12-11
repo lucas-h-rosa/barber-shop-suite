@@ -71,7 +71,7 @@ With the API started from the repository root, the simplest way to use the web v
 
 ---
 
-## 🧠 Features
+## ✨ Key Features
 
 - Automatic bootstrap: opens the initial setup when the database has no barbershop and login when configuration already exists.
 - Idempotent schema initialization and migrations that preserve appointment history.
@@ -93,24 +93,24 @@ With the API started from the repository root, the simplest way to use the web v
 
 ## 🧭 Table of Contents
 
-- [Architecture](#-architecture)
+- [Architecture](#️-architecture)
 - [Running Each Module](#-running-each-module)
 - [Shared Core and RF11 Parity](#-shared-core-and-rf11-parity)
 - [Shared Demo Data](#-shared-demo-data)
-- [Shared Images](#-shared-images)
+- [Shared Images](#️-shared-images)
 - [Tech Stack](#-tech-stack)
-- [Project Construction Rules](#-project-construction-rules)
-- [Requirements](#-requirements)
-- [Installation and Database](#-installation-and-database)
+- [Project Ground Rules](#-project-ground-rules)
+- [Requirements](#️-requirements)
+- [Installation](#-installation)
 - [Environment Variables](#-environment-variables)
-- [Desktop Deployment](#-desktop-deployment-windows--linux)
-- [Main Screens](#-main-screens)
+- [Desktop Deployment (Windows / Linux)](#-desktop-deployment-windows--linux)
+- [Main Screens](#️-main-screens)
 - [Implemented Business Rules](#-implemented-business-rules)
 - [Requirements Compliance](#-requirements-compliance)
 - [Automated Testing](#-automated-testing)
-- [System Verification](#-system-verification-smoke-test)
+- [System Verification (Smoke Test)](#-system-verification-smoke-test)
 - [Screenshots](#-screenshots)
-- [Author](#-author)
+- [Author](#‍-author)
 - [License](#-license)
 
 ---
@@ -248,7 +248,7 @@ This keeps the visual identity aligned across web, API, and desktop, avoids asse
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Tech Stack
 
 - **Platform:** Java 17 · Spring Boot 3.2.5 · HTML5 / CSS3 / Vanilla JavaScript
 - **Build System:** Apache Maven (multi-module monorepo)
@@ -260,7 +260,7 @@ This keeps the visual identity aligned across web, API, and desktop, avoids asse
 
 ---
 
-## 📐 Project Construction Rules
+## 📐 Project Ground Rules
 
 - New technical logic uses English identifiers for classes, methods, variables, routes, JSON contracts, tables, and columns. Existing Portuguese domain names remain when they are already part of the project contract.
 - Code comments explain non-obvious decisions and constraints, not self-evident operations.
@@ -279,7 +279,7 @@ This keeps the visual identity aligned across web, API, and desktop, avoids asse
 
 ---
 
-## 🔧 Installation and Database
+## 🔧 Installation
 
 ```bash
 git clone https://github.com/lucas-h-rosa/barber-shop-suite.git
@@ -471,3 +471,5 @@ java -cp desktop/target/barber-shop-desktop-1.0-SNAPSHOT.jar br.com.barbershop.a
 Distributed under the MIT License. See [LICENSE](./LICENSE) for details.
 
 The MIT License covers original code and assets in this repository. Third-party libraries and tools remain subject to their respective licenses.
+
+---
