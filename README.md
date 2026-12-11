@@ -559,6 +559,7 @@ java -cp desktop/target/barber-shop-desktop-1.0-SNAPSHOT.jar br.com.barbershop.a
 - Repositório: <https://github.com/lucas-h-rosa/barber-shop-suite>
 - GitHub: <https://github.com/lucas-h-rosa>
 - LinkedIn: <https://www.linkedin.com/in/lucas-hochmann-rosa>
+- E-mail: <contato.lucashrosa@gmail.com>
 
 ---
 
